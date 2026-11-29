@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padikku AI | Learn Without Limits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Padikku AI</h1>
+        <p>Learn in Malayalam. Understand in English.</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Namaskaram! 👋</h2>
+            <p>What would you like to learn today?</p>
+        </section>
+
+        <section class="features">
+
+            <div class="feature-card">
+                <h3>🎙️ Voice Learning</h3>
+                <p>Ask questions in Malayalam or English and learn through simple explanations.</p>
+                <button id="voiceButton">Start Learning</button>
+            </div>
+
+            <div class="feature-card">
+                <h3>📖 Smart Dictionary</h3>
+                <p>Discover difficult English words with simple meanings and Malayalam explanations.</p>
+                <button id="dictionaryButton">Open Dictionary</button>
+            </div>
+
+            <div class="feature-card">
+                <h3>🧠 Quick Quiz</h3>
+                <p>Test what you have learned with short interactive questions.</p>
+                <button id="quizButton">Take a Quiz</button>
+            </div>
+
+            <div class="feature-card">
+                <h3>⭐ My Words</h3>
+                <p>Keep track of new words and build your vocabulary.</p>
+                <button id="wordsButton">View My Words</button>
+            </div>
+
+        </section>
+        <!-- Voice Learning Section -->
+        <section id="voiceSection" hidden>
+            <h2>🎙️ Voice Learning</h2>
+            <p>Ask your questions in Malayalam or English.</p>
+            <button id="startVoiceButton">Start Speaking</button>
+            <div id="voiceResult"></div>
+            <button id="speakButton" hidden>🔊 Listen to Answer</button>
+        </section>
+
+        <!-- Smart Dictionary Section -->
+        <section id="dictionarySection" hidden>
+            <h2>📖 Smart Dictionary</h2>
+            <p>Discover difficult English words.</p>
+
+            <input
+                type="text"
+                id="dictionaryInput"
+                placeholder="Enter an English word"
+            >
+            <button id="searchWordButton">Search Word</button>
+
+            <div id="dictionaryResult"></div>
+        </section>
+
+        <!-- Quick Quiz Section -->
+        <section id="quizSection" hidden>
+            <h2>🧠 Quick Quiz</h2>
+            <p>Test your English vocabulary knowledge.</p>
+            <button id="startQuizButton">Start Quiz</button>
+            <div id="quizResult"></div>
+        </section>
+
+        <!-- My Words Section -->
+        <section id="wordsSection" hidden>
+            <h2>⭐ My Words</h2>
+            <p>Your personal vocabulary collection.</p>
+            <div id="savedWords"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made for students, powered by curiosity ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
