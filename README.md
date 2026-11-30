@@ -35,6 +35,37 @@ The project aims to make learning more accessible, interactive, and student-frie
 ## ⚙️ Current Prototype
 
 This hackathon prototype uses predefined educational responses, browser speech recognition and synthesis, and local storage for saved vocabulary. It does not yet connect to a live AI model or external database.
+## 🐳 Run with Docker
+
+Padikku AI can be run locally using Docker Compose.
+
+### Requirements
+- Docker Desktop installed and running.
+
+### Steps
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/angelzammu/Padikku-AI.git
+   ```
+
+2. Navigate to the project folder:
+   ```bash
+   cd Padikku-AI
+   ```
+
+3. Start the application:
+   ```bash
+   docker compose up
+   ```
+
+4. Open your browser and visit:
+   **http://localhost:3000**
+
+To stop the application, press `Ctrl + C` in the terminal.
+
+No API keys or environment variables are required.
+
 
 ## 🎯 Vision
 
